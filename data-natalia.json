@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T15:58:01.125Z",
+  "updated": "2026-12-01T06:37:20.058Z",
   "events": [
     {
       "date": "2026-11-06",
@@ -149,15 +149,6 @@
       "date": "2026-11-06",
       "title": "(sem título)",
       "url": "https://notion.so/40f82cfc4f0a80c28d6adf57b21094d9",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
-      "date": "2026-09-09",
-      "title": "(sem título)",
-      "url": "https://notion.so/3d582cfc4f0a8088bf8cef0ed5175e52",
       "bg": "#d3e5ef",
       "fg": "#2e7dc7",
       "name": "eko",

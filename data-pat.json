@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T15:58:01.125Z",
+  "updated": "2026-12-01T06:37:20.058Z",
   "events": [
     {
       "date": "2026-11-06",
@@ -272,36 +272,9 @@
       "done": false
     },
     {
-      "date": "2026-09-16",
-      "title": "(sem título)",
-      "url": "https://notion.so/3ec82cfc4f0a8054b7b0e7cc3ed1f946",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
-      "date": "2026-09-16",
-      "title": "(sem título)",
-      "url": "https://notion.so/3ec82cfc4f0a8084b23af21ecf12a692",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
       "date": "2026-10-08",
       "title": "(sem título)",
       "url": "https://notion.so/3ec82cfc4f0a800db0f9cd8fc79b8dad",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
-      "date": "2026-09-16",
-      "title": "(sem título)",
-      "url": "https://notion.so/3ec82cfc4f0a8024ae13c2c1ad8d0122",
       "bg": "#d3e5ef",
       "fg": "#2e7dc7",
       "name": "eko",
@@ -365,78 +338,6 @@
       "date": "2026-10-06",
       "title": "(sem título)",
       "url": "https://notion.so/3dc82cfc4f0a8054a27fe8b5e86263a6",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
-      "date": "2026-09-09",
-      "title": "(sem título)",
-      "url": "https://notion.so/3d582cfc4f0a8088bf8cef0ed5175e52",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
-      "date": "2026-09-17",
-      "title": "(sem título)",
-      "url": "https://notion.so/3d582cfc4f0a80a887c3fc0114462db7",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
-      "date": "2026-09-09",
-      "title": "(sem título)",
-      "url": "https://notion.so/3d582cfc4f0a805b9963d8abacba27f7",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
-      "date": "2026-09-21",
-      "title": "(sem título)",
-      "url": "https://notion.so/3ca82cfc4f0a812b8d64cac8f13ade50",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
-      "date": "2026-09-01",
-      "title": "(sem título)",
-      "url": "https://notion.so/3ca82cfc4f0a81b2add1db01ef86b503",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
-      "date": "2026-09-19",
-      "title": "(sem título)",
-      "url": "https://notion.so/3ca82cfc4f0a812eb440d6a254695deb",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
-      "date": "2026-09-18",
-      "title": "(sem título)",
-      "url": "https://notion.so/3ca82cfc4f0a814d92a8eb6f577b209b",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
-      "date": "2026-09-21",
-      "title": "(sem título)",
-      "url": "https://notion.so/3ca82cfc4f0a81cbb90cecc03c896764",
       "bg": "#d3e5ef",
       "fg": "#2e7dc7",
       "name": "eko",
@@ -531,105 +432,6 @@
       "fg": "#448361",
       "name": "jocil",
       "done": false
-    },
-    {
-      "date": "2026-09-03",
-      "title": "[JOC] - S11/08 - Algumas tecnologias existem para aparecer.",
-      "url": "https://notion.so/3ca82cfc4f0a81ecb6d8ce64ca366b52",
-      "bg": "#dbeddb",
-      "fg": "#448361",
-      "name": "jocil",
-      "done": true
-    },
-    {
-      "date": "2026-09-08",
-      "title": "[JOC] - S09/08 - O quarto pode até ser silencioso.",
-      "url": "https://notion.so/3ca82cfc4f0a812a8de9eb0bbe4ec294",
-      "bg": "#dbeddb",
-      "fg": "#448361",
-      "name": "jocil",
-      "done": true
-    },
-    {
-      "date": "2026-09-01",
-      "title": "[JOC] - S28/07 - [TECIDOS] - Escolher um tecido é escolher como um ambiente será vivido.",
-      "url": "https://notion.so/3ca82cfc4f0a81649f5ddd33f52c6a96",
-      "bg": "#dbeddb",
-      "fg": "#448361",
-      "name": "jocil",
-      "done": true
-    },
-    {
-      "date": "2026-09-02",
-      "title": "[JOC] - S07/08 - Os melhores momentos quase sempre acontecem sem planejamento.",
-      "url": "https://notion.so/3ca82cfc4f0a81ddbed2cce851a6de2b",
-      "bg": "#dbeddb",
-      "fg": "#448361",
-      "name": "jocil",
-      "done": true
-    },
-    {
-      "date": "2026-09-09",
-      "title": "[CB] 09.09 - FOCO EM MILÃO 2027",
-      "url": "https://notion.so/3d682cfc4f0a80b2bb3edb7ce64068ee",
-      "bg": "#e8deee",
-      "fg": "#9065b0",
-      "name": "movelaria",
-      "done": true
-    },
-    {
-      "date": "2026-09-02",
-      "title": "Stories — Poltrona Harper | Kleisa + Movelaria",
-      "url": "https://notion.so/3ca82cfc4f0a8105943ce08bc66231cd",
-      "bg": "#e8deee",
-      "fg": "#9065b0",
-      "name": "movelaria",
-      "done": true
-    },
-    {
-      "date": "2026-09-10",
-      "title": "Stories — Curadoria de Poltronas | Movelaria",
-      "url": "https://notion.so/3ca82cfc4f0a81fc8d58dcecc00de0ce",
-      "bg": "#e8deee",
-      "fg": "#9065b0",
-      "name": "movelaria",
-      "done": true
-    },
-    {
-      "date": "2026-09-03",
-      "title": "[01/09] Stories — Rituais do Spa Amelis",
-      "url": "https://notion.so/3ce82cfc4f0a81f587d6ddccbbe059b9",
-      "bg": "#f5e0e9",
-      "fg": "#c04274",
-      "name": "amelis",
-      "done": true
-    },
-    {
-      "date": "2026-09-01",
-      "title": "[EXTRA] Loção kur",
-      "url": "https://notion.so/3c682cfc4f0a8090acc2f8081813c5de",
-      "bg": "#f5e0e9",
-      "fg": "#c04274",
-      "name": "amelis",
-      "done": true
-    },
-    {
-      "date": "2026-09-02",
-      "title": "[10/08] [10] Inegociáveis — o cuidado que vira escolha de vida",
-      "url": "https://notion.so/36c82cfc4f0a813797cad7e343b7eaf8",
-      "bg": "#f5e0e9",
-      "fg": "#c04274",
-      "name": "amelis",
-      "done": true
-    },
-    {
-      "date": "2026-09-02",
-      "title": "Reunião de ajustes",
-      "url": "https://notion.so/3cb82cfc4f0a8038823cca68dd35cc0f",
-      "bg": "#fdecc8",
-      "fg": "#8a4e00",
-      "name": "ch representações",
-      "done": true
     }
   ]
 }

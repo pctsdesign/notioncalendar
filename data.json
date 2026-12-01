@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T15:58:01.125Z",
+  "updated": "2026-12-01T06:37:20.058Z",
   "events": [
     {
       "date": "2026-11-30",
@@ -641,15 +641,6 @@
       "done": false
     },
     {
-      "date": "2026-09-30",
-      "title": "(sem título)",
-      "url": "https://notion.so/3dc82cfc4f0a80248f7bd57b2f75907a",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
       "date": "2026-10-01",
       "title": "(sem título)",
       "url": "https://notion.so/3dc82cfc4f0a802f9e07e471bf7ac6d5",
@@ -659,171 +650,9 @@
       "done": false
     },
     {
-      "date": "2026-09-25",
-      "title": "(sem título)",
-      "url": "https://notion.so/3dc82cfc4f0a8085a5b2e9789c73988d",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
-      "date": "2026-09-28",
-      "title": "(sem título)",
-      "url": "https://notion.so/3dc82cfc4f0a803b9a2ad7961d81f8b5",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
-      "date": "2026-09-26",
-      "title": "(sem título)",
-      "url": "https://notion.so/3dc82cfc4f0a8044b1bcd065a6959c73",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
       "date": "2026-10-01",
       "title": "(sem título)",
       "url": "https://notion.so/3dc82cfc4f0a8042afaee7a3879fb661",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
-      "date": "2026-09-23",
-      "title": "(sem título)",
-      "url": "https://notion.so/3d582cfc4f0a8073bf54fee8f19db0e2",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
-      "date": "2026-09-17",
-      "title": "(sem título)",
-      "url": "https://notion.so/3d582cfc4f0a800ab5d6cb9b931586fe",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
-      "date": "2026-09-22",
-      "title": "(sem título)",
-      "url": "https://notion.so/3d582cfc4f0a8088bf8cef0ed5175e52",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
-      "date": "2026-09-22",
-      "title": "(sem título)",
-      "url": "https://notion.so/3d582cfc4f0a80a887c3fc0114462db7",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
-      "date": "2026-09-12",
-      "title": "(sem título)",
-      "url": "https://notion.so/3d582cfc4f0a805b9963d8abacba27f7",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
-      "date": "2026-09-21",
-      "title": "(sem título)",
-      "url": "https://notion.so/3ca82cfc4f0a812b8d64cac8f13ade50",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
-      "date": "2026-09-23",
-      "title": "(sem título)",
-      "url": "https://notion.so/3ca82cfc4f0a8116a325fdbbf03970f7",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
-      "date": "2026-09-18",
-      "title": "(sem título)",
-      "url": "https://notion.so/3ca82cfc4f0a812eb440d6a254695deb",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
-      "date": "2026-09-18",
-      "title": "(sem título)",
-      "url": "https://notion.so/3ca82cfc4f0a814d92a8eb6f577b209b",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
-      "date": "2026-09-17",
-      "title": "(sem título)",
-      "url": "https://notion.so/3ca82cfc4f0a8190bcf1d2ea8b1c4739",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
-      "date": "2026-09-24",
-      "title": "(sem título)",
-      "url": "https://notion.so/3ca82cfc4f0a81cbb90cecc03c896764",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
-      "date": "2026-09-14",
-      "title": "(sem título)",
-      "url": "https://notion.so/3ca82cfc4f0a81d09edefaff293841bb",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
-      "date": "2026-09-02",
-      "title": "(sem título)",
-      "url": "https://notion.so/3ca82cfc4f0a81808f17cf0da3e2ac6d",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
-      "date": "2026-09-11",
-      "title": "(sem título)",
-      "url": "https://notion.so/3ca82cfc4f0a81bea3f8e9a19a87a7b5",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
-      "date": "2026-09-01",
-      "title": "(sem título)",
-      "url": "https://notion.so/3ca82cfc4f0a81e684b7c25006dd94b1",
       "bg": "#d3e5ef",
       "fg": "#2e7dc7",
       "name": "eko",
@@ -1190,72 +1019,9 @@
       "done": false
     },
     {
-      "date": "2026-09-29",
-      "title": "[JOC] - S23/09 - Sofá no lugar. (1)",
-      "url": "https://notion.so/3e882cfc4f0a80729b85c1dc91812374",
-      "bg": "#dbeddb",
-      "fg": "#448361",
-      "name": "jocil",
-      "done": true
-    },
-    {
-      "date": "2026-09-07",
-      "title": "[independência do brasil]",
-      "url": "https://notion.so/3cb82cfc4f0a80828fbac0b0a3242350",
-      "bg": "#dbeddb",
-      "fg": "#448361",
-      "name": "jocil",
-      "done": true
-    },
-    {
-      "date": "2026-09-15",
-      "title": "[JOC] - S31/07 - Há uma beleza única na luz em movimento. Ela muda o ambiente sem alterar sua essência.",
-      "url": "https://notion.so/3ca82cfc4f0a8155accefb2fdd5b5d02",
-      "bg": "#dbeddb",
-      "fg": "#448361",
-      "name": "jocil",
-      "done": true
-    },
-    {
-      "date": "2026-09-16",
-      "title": "[JOC] - S03/08 - Algumas escolhas transformam o olhar.",
-      "url": "https://notion.so/3ca82cfc4f0a8195b3ebca3210943b8e",
-      "bg": "#dbeddb",
-      "fg": "#448361",
-      "name": "jocil",
-      "done": true
-    },
-    {
       "date": "2026-10-08",
       "title": "[JOC] - S30/07 - Uma casa bonita chama atenção.",
       "url": "https://notion.so/3ca82cfc4f0a81e7b5fbe7d7ebbb3667",
-      "bg": "#dbeddb",
-      "fg": "#448361",
-      "name": "jocil",
-      "done": true
-    },
-    {
-      "date": "2026-09-18",
-      "title": "[JOC] - S14/08 - O quarto é o único ambiente da casa onde o tempo parece desacelerar naturalmente.",
-      "url": "https://notion.so/3ca82cfc4f0a8107952fc65312cf6870",
-      "bg": "#dbeddb",
-      "fg": "#448361",
-      "name": "jocil",
-      "done": true
-    },
-    {
-      "date": "2026-09-29",
-      "title": "[JOC] - S29/09 - A casa não fica pronta quando o último móvel chega.",
-      "url": "https://notion.so/3ca82cfc4f0a81278e0acd4a0f612123",
-      "bg": "#dbeddb",
-      "fg": "#448361",
-      "name": "jocil",
-      "done": true
-    },
-    {
-      "date": "2026-09-28",
-      "title": "[JOC] - S28/09 - Uma almofada pode ser pequena na composição.",
-      "url": "https://notion.so/3ca82cfc4f0a8149b560e356be49eb4f",
       "bg": "#dbeddb",
       "fg": "#448361",
       "name": "jocil",
@@ -1289,15 +1055,6 @@
       "done": true
     },
     {
-      "date": "2026-09-04",
-      "title": "[JOC] - S12/08 - Alguns ambientes encantam pela arquitetura.",
-      "url": "https://notion.so/3ca82cfc4f0a81698698d90cc17fa8dc",
-      "bg": "#dbeddb",
-      "fg": "#448361",
-      "name": "jocil",
-      "done": true
-    },
-    {
       "date": "2026-10-14",
       "title": "[JOC] - S31/08 - Antes de escolher a cor do enxoval, pense:",
       "url": "https://notion.so/3ca82cfc4f0a8173a20dc5afb09de86b",
@@ -1316,15 +1073,6 @@
       "done": false
     },
     {
-      "date": "2026-09-06",
-      "title": "[JOC] - S10/08 - Nenhuma casa é igual à outra.",
-      "url": "https://notion.so/3ca82cfc4f0a818eae63e0072d224ba7",
-      "bg": "#dbeddb",
-      "fg": "#448361",
-      "name": "jocil",
-      "done": true
-    },
-    {
       "date": "2026-10-06",
       "title": "[JOC] - S25/08",
       "url": "https://notion.so/3ca82cfc4f0a81918bd1d3b75f79501f",
@@ -1332,24 +1080,6 @@
       "fg": "#448361",
       "name": "jocil",
       "done": false
-    },
-    {
-      "date": "2026-09-21",
-      "title": "[JOC] - S26/08 - A diferença vai muito além da decoração.",
-      "url": "https://notion.so/3ca82cfc4f0a81aca0f9cd194b452d33",
-      "bg": "#dbeddb",
-      "fg": "#448361",
-      "name": "jocil",
-      "done": true
-    },
-    {
-      "date": "2026-09-30",
-      "title": "[JOC] - S30/09  - Algumas escolhas pedem tempo.",
-      "url": "https://notion.so/3ca82cfc4f0a81baac5af2d24946bbc3",
-      "bg": "#dbeddb",
-      "fg": "#448361",
-      "name": "jocil",
-      "done": true
     },
     {
       "date": "2026-10-06",
@@ -1379,51 +1109,6 @@
       "done": true
     },
     {
-      "date": "2026-09-22",
-      "title": "[JOC] - S17/08  - Um ambiente interessante não entrega tudo de uma vez.",
-      "url": "https://notion.so/3ca82cfc4f0a81df9109dee9a32a2457",
-      "bg": "#dbeddb",
-      "fg": "#448361",
-      "name": "jocil",
-      "done": true
-    },
-    {
-      "date": "2026-09-10",
-      "title": "[JOC] - S11/08 - Algumas tecnologias existem para aparecer.",
-      "url": "https://notion.so/3ca82cfc4f0a81ecb6d8ce64ca366b52",
-      "bg": "#dbeddb",
-      "fg": "#448361",
-      "name": "jocil",
-      "done": true
-    },
-    {
-      "date": "2026-09-21",
-      "title": "[JOC] - S09/08 - O quarto pode até ser silencioso.",
-      "url": "https://notion.so/3ca82cfc4f0a812a8de9eb0bbe4ec294",
-      "bg": "#dbeddb",
-      "fg": "#448361",
-      "name": "jocil",
-      "done": true
-    },
-    {
-      "date": "2026-09-23",
-      "title": "[JOC] - S13/08 - Existem materiais que atravessam o tempo sem perder a beleza.",
-      "url": "https://notion.so/3ca82cfc4f0a815588e1f6a2c16ab0f6",
-      "bg": "#dbeddb",
-      "fg": "#448361",
-      "name": "jocil",
-      "done": true
-    },
-    {
-      "date": "2026-09-11",
-      "title": "[JOC] - S28/07 - [TECIDOS] - Escolher um tecido é escolher como um ambiente será vivido.",
-      "url": "https://notion.so/3ca82cfc4f0a81649f5ddd33f52c6a96",
-      "bg": "#dbeddb",
-      "fg": "#448361",
-      "name": "jocil",
-      "done": true
-    },
-    {
       "date": "2026-10-05",
       "title": "[JOC] - S21/08 - ",
       "url": "https://notion.so/3ca82cfc4f0a8193a6efd095249610d5",
@@ -1431,60 +1116,6 @@
       "fg": "#448361",
       "name": "jocil",
       "done": false
-    },
-    {
-      "date": "2026-09-08",
-      "title": "[JOC] - S02/08 - Existem projetos que impressionam no primeiro olhar.",
-      "url": "https://notion.so/3ca82cfc4f0a81d7a79afc321c1e609c",
-      "bg": "#dbeddb",
-      "fg": "#448361",
-      "name": "jocil",
-      "done": true
-    },
-    {
-      "date": "2026-09-14",
-      "title": "[JOC] - S07/08 - Os melhores momentos quase sempre acontecem sem planejamento.",
-      "url": "https://notion.so/3ca82cfc4f0a81ddbed2cce851a6de2b",
-      "bg": "#dbeddb",
-      "fg": "#448361",
-      "name": "jocil",
-      "done": true
-    },
-    {
-      "date": "2026-09-03",
-      "title": "[JOC] - S27/07 - [ENXOVAL] - Toda boa noite começa muito antes do descanso.",
-      "url": "https://notion.so/3ca82cfc4f0a814fa650f4cc91e50843",
-      "bg": "#dbeddb",
-      "fg": "#448361",
-      "name": "jocil",
-      "done": true
-    },
-    {
-      "date": "2026-09-02",
-      "title": "[JOC] - S08/07 - [TAPETES] - O ambiente pode estar completo.",
-      "url": "https://notion.so/3ca82cfc4f0a8199b244c4c618692907",
-      "bg": "#dbeddb",
-      "fg": "#448361",
-      "name": "jocil",
-      "done": true
-    },
-    {
-      "date": "2026-09-09",
-      "title": "[JOC] - S01/08 - Antes de iluminar um ambiente, a luz desenha a arquitetura.",
-      "url": "https://notion.so/3ca82cfc4f0a81cda89fd08440bf714f",
-      "bg": "#dbeddb",
-      "fg": "#448361",
-      "name": "jocil",
-      "done": true
-    },
-    {
-      "date": "2026-09-01",
-      "title": "[JOC] - S17/07 - Alguns materiais carregam uma beleza que o tempo não modifica.",
-      "url": "https://notion.so/3ca82cfc4f0a81f5a72fe74f4ac6ecf0",
-      "bg": "#dbeddb",
-      "fg": "#448361",
-      "name": "jocil",
-      "done": true
     },
     {
       "date": "2026-11-12",
@@ -1610,7 +1241,7 @@
       "bg": "#fadec9",
       "fg": "#c47615",
       "name": "ppg",
-      "done": false
+      "done": true
     },
     {
       "date": "2026-11-30",
@@ -1988,7 +1619,7 @@
       "bg": "#fadec9",
       "fg": "#c47615",
       "name": "ppg",
-      "done": false
+      "done": true
     },
     {
       "date": "2026-10-31",
@@ -2052,15 +1683,6 @@
       "fg": "#c47615",
       "name": "ppg",
       "done": true
-    },
-    {
-      "date": "2026-09-05",
-      "title": "[PPG] F05.10 - POV: você veio só almoçar no Moinho.",
-      "url": "https://notion.so/3ed82cfc4f0a8050b675ff19dd7edfb6",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": false
     },
     {
       "date": "2026-10-05",
@@ -2303,7 +1925,7 @@
       "bg": "#fadec9",
       "fg": "#c47615",
       "name": "ppg",
-      "done": false
+      "done": true
     },
     {
       "date": "2026-10-03",
@@ -2540,141 +2162,6 @@
       "done": true
     },
     {
-      "date": "2026-09-07",
-      "title": "[ST] - ",
-      "url": "https://notion.so/3d282cfc4f0a802fa2dbf797ebe7252c",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-09-03",
-      "title": "(sem título)",
-      "url": "https://notion.so/3d082cfc4f0a80acb935f6e5012f9972",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-09-25",
-      "title": "[evento] mercinho sanfoneiro",
-      "url": "https://notion.so/3cd82cfc4f0a81118593dc2fd343e0a8",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-09-26",
-      "title": "[evento] citrika",
-      "url": "https://notion.so/3cd82cfc4f0a81258372f1b5b61baa12",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-09-18",
-      "title": "[evento] mercinho sanfoneiro",
-      "url": "https://notion.so/3cd82cfc4f0a81348bede512a8504d23",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-09-06",
-      "title": "[evento] kauany",
-      "url": "https://notion.so/3cd82cfc4f0a8158af76cf40a71cb636",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-09-04",
-      "title": "[evento] vitor sanfoneiro",
-      "url": "https://notion.so/3cd82cfc4f0a819b89c2c58a2a59908e",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-09-05",
-      "title": "[evento] casamento bruna e higor",
-      "url": "https://notion.so/3cd82cfc4f0a81b999a3caf4b190e44a",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-09-19",
-      "title": "[evento] roberto sanfoneiro",
-      "url": "https://notion.so/3cd82cfc4f0a81d49571c8cbcc5783f4",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-09-12",
-      "title": "[evento] doninho oliveira",
-      "url": "https://notion.so/3cd82cfc4f0a81dd98b3d1248ca85938",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-09-11",
-      "title": "[evento] roberto sanfoneiro",
-      "url": "https://notion.so/3cd82cfc4f0a81f6b581f9eb75df72d7",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-09-07",
-      "title": "ex.: [arte] carrossel",
-      "url": "https://notion.so/3cc82cfc4f0a80c38b2cea6332983ebc",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-09-10",
-      "title": "ex.: [pausa na vila] - promoção",
-      "url": "https://notion.so/3cc82cfc4f0a80fab144dd3438243eea",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-09-08",
-      "title": "ex.: [venda da oktoberfest]",
-      "url": "https://notion.so/3cc82cfc4f0a80d185d3c9b1086fa636",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-09-09",
-      "title": "ex.: [divulgar musica da semana]",
-      "url": "https://notion.so/3cc82cfc4f0a8026a7e7cb4faf472186",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
       "date": "2026-11-09",
       "title": "BRIEFING - CLUBE",
       "url": "https://notion.so/41382cfc4f0a8069a742cbc4aa89d28e",
@@ -2717,7 +2204,7 @@
       "bg": "#e8deee",
       "fg": "#9065b0",
       "name": "movelaria",
-      "done": false
+      "done": true
     },
     {
       "date": "2026-10-28",
@@ -2732,105 +2219,6 @@
       "date": "2026-11-11",
       "title": "JORNAL | AGORA RN - CATÁLOGO — ESQUENTA BLACK FRIDAY",
       "url": "https://notion.so/40182cfc4f0a801f9269c054c0e77c01",
-      "bg": "#e8deee",
-      "fg": "#9065b0",
-      "name": "movelaria",
-      "done": false
-    },
-    {
-      "date": "2026-09-11",
-      "title": "[CB] 11.09 — FOCO EM EXPERIÊNCIAS NACIONAIS + PERTENCIMENTO",
-      "url": "https://notion.so/3d682cfc4f0a80c6a58ffa3b52f42b87",
-      "bg": "#e8deee",
-      "fg": "#9065b0",
-      "name": "movelaria",
-      "done": true
-    },
-    {
-      "date": "2026-09-10",
-      "title": "[CB] 10.09 —  FOCO EM EXPERIÊNCIAS INTERNACIONAIS",
-      "url": "https://notion.so/3d682cfc4f0a80ecb681c4b67a45f696",
-      "bg": "#e8deee",
-      "fg": "#9065b0",
-      "name": "movelaria",
-      "done": true
-    },
-    {
-      "date": "2026-09-09",
-      "title": "[CB] 09.09 - FOCO EM MILÃO 2027",
-      "url": "https://notion.so/3d682cfc4f0a80b2bb3edb7ce64068ee",
-      "bg": "#e8deee",
-      "fg": "#9065b0",
-      "name": "movelaria",
-      "done": true
-    },
-    {
-      "date": "2026-09-05",
-      "title": "[CM] S05/09 - A campanha termina. As experiências continuam.",
-      "url": "https://notion.so/3ce82cfc4f0a81eeba94c20b09f82ac3",
-      "bg": "#e8deee",
-      "fg": "#9065b0",
-      "name": "movelaria",
-      "done": true
-    },
-    {
-      "date": "2026-09-01",
-      "title": "[CM] S01/09 - Para onde seus pontos podem te levar?",
-      "url": "https://notion.so/3ce82cfc4f0a817499d9eef7b87503b5",
-      "bg": "#e8deee",
-      "fg": "#9065b0",
-      "name": "movelaria",
-      "done": true
-    },
-    {
-      "date": "2026-09-04",
-      "title": "[CM] S04/09 - Último dia + próximos destinos",
-      "url": "https://notion.so/3ce82cfc4f0a819682fef5887d7a27a8",
-      "bg": "#e8deee",
-      "fg": "#9065b0",
-      "name": "movelaria",
-      "done": true
-    },
-    {
-      "date": "2026-09-03",
-      "title": "[CM] S03/09 - Ainda dá tempo de viver 2026",
-      "url": "https://notion.so/3ce82cfc4f0a81b88321e78e2983ae6c",
-      "bg": "#e8deee",
-      "fg": "#9065b0",
-      "name": "movelaria",
-      "done": true
-    },
-    {
-      "date": "2026-09-02",
-      "title": "[CM] S02/09 - Milão 2027 + Destino Surpresa",
-      "url": "https://notion.so/3ce82cfc4f0a81d3ac94f4958793b6c2",
-      "bg": "#e8deee",
-      "fg": "#9065b0",
-      "name": "movelaria",
-      "done": true
-    },
-    {
-      "date": "2026-09-01",
-      "title": "Stories - Sequencia sobre apartamento de Mário",
-      "url": "https://notion.so/3ce82cfc4f0a80d3ba68c7fc0635e87a",
-      "bg": "#e8deee",
-      "fg": "#9065b0",
-      "name": "movelaria",
-      "done": true
-    },
-    {
-      "date": "2026-09-03",
-      "title": "Stories — Poltrona Harper | Kleisa + Movelaria",
-      "url": "https://notion.so/3ca82cfc4f0a8105943ce08bc66231cd",
-      "bg": "#e8deee",
-      "fg": "#9065b0",
-      "name": "movelaria",
-      "done": true
-    },
-    {
-      "date": "2026-09-10",
-      "title": "Stories — Curadoria de Poltronas | Movelaria",
-      "url": "https://notion.so/3ca82cfc4f0a81fc8d58dcecc00de0ce",
       "bg": "#e8deee",
       "fg": "#9065b0",
       "name": "movelaria",
@@ -2879,177 +2267,6 @@
       "bg": "#e8deee",
       "fg": "#9065b0",
       "name": "movelaria",
-      "done": true
-    },
-    {
-      "date": "2026-09-01",
-      "title": "[WPP] COMPRE AGORA E RECEBA ANTES DO NATAL ",
-      "url": "https://notion.so/3c982cfc4f0a8000a035f3c686483b67",
-      "bg": "#e8deee",
-      "fg": "#9065b0",
-      "name": "movelaria",
-      "done": true
-    },
-    {
-      "date": "2026-09-07",
-      "title": "[FERIADO]",
-      "url": "https://notion.so/3c982cfc4f0a80f284f0c78cf2caf014",
-      "bg": "#e8deee",
-      "fg": "#9065b0",
-      "name": "movelaria",
-      "done": true
-    },
-    {
-      "date": "2026-09-21",
-      "title": "[SEMANA DE OPORTUNIDADES - DE X POR Y]",
-      "url": "https://notion.so/3c982cfc4f0a802789b0fc68dd02fa5a",
-      "bg": "#e8deee",
-      "fg": "#9065b0",
-      "name": "movelaria",
-      "done": true
-    },
-    {
-      "date": "2026-09-18",
-      "title": "48H [60%+10]",
-      "url": "https://notion.so/3c982cfc4f0a80378860f5f38bed7803",
-      "bg": "#e8deee",
-      "fg": "#9065b0",
-      "name": "movelaria",
-      "done": true
-    },
-    {
-      "date": "2026-09-15",
-      "title": "72H [60%+10]",
-      "url": "https://notion.so/3c982cfc4f0a809ab8f9c305b6ed8167",
-      "bg": "#e8deee",
-      "fg": "#9065b0",
-      "name": "movelaria",
-      "done": true
-    },
-    {
-      "date": "2026-09-28",
-      "title": "72H [70% OFF EM ATÉ 12X]",
-      "url": "https://notion.so/3c982cfc4f0a802dac0bed3d82ac0831",
-      "bg": "#e8deee",
-      "fg": "#9065b0",
-      "name": "movelaria",
-      "done": true
-    },
-    {
-      "date": "2026-09-08",
-      "title": "[BOTA FORA] SELEÇÃO DE BANQUETAS E CADEIRAS [CATÁLOGO] 07 A 11/09",
-      "url": "https://notion.so/3c982cfc4f0a80fc86ffdb770fae4164",
-      "bg": "#e8deee",
-      "fg": "#9065b0",
-      "name": "movelaria",
-      "done": true
-    },
-    {
-      "date": "2026-09-01",
-      "title": "[BOTA FORA] SELEÇÃO DE BANQUETAS E CADEIRAS [CATÁLOGO]",
-      "url": "https://notion.so/3c982cfc4f0a803796caeccd12595f4f",
-      "bg": "#e8deee",
-      "fg": "#9065b0",
-      "name": "movelaria",
-      "done": true
-    },
-    {
-      "date": "2026-09-21",
-      "title": "Produção de Material para Parceria Institucional (ASSEJUF-RN)",
-      "url": "https://notion.so/3df82cfc4f0a80c5b3edfebec6af35d3",
-      "bg": "#f5e0e9",
-      "fg": "#c04274",
-      "name": "amelis",
-      "done": true
-    },
-    {
-      "date": "2026-09-03",
-      "title": "[acompanhamento de Karla]",
-      "url": "https://notion.so/3d582cfc4f0a80adbb10cc027e74dc14",
-      "bg": "#f5e0e9",
-      "fg": "#c04274",
-      "name": "amelis",
-      "done": true
-    },
-    {
-      "date": "2026-09-08",
-      "title": "[repost do evento]",
-      "url": "https://notion.so/3d582cfc4f0a803b86dfd828e01310a6",
-      "bg": "#f5e0e9",
-      "fg": "#c04274",
-      "name": "amelis",
-      "done": true
-    },
-    {
-      "date": "2026-09-01",
-      "title": "[01/09] Stories — Rituais do Spa Amelis",
-      "url": "https://notion.so/3ce82cfc4f0a81f587d6ddccbbe059b9",
-      "bg": "#f5e0e9",
-      "fg": "#c04274",
-      "name": "amelis",
-      "done": true
-    },
-    {
-      "date": "2026-09-07",
-      "title": "[feriado]",
-      "url": "https://notion.so/3cd82cfc4f0a803d9924e79ce89aedca",
-      "bg": "#f5e0e9",
-      "fg": "#c04274",
-      "name": "amelis",
-      "done": true
-    },
-    {
-      "date": "2026-09-01",
-      "title": "Produção de Material para Parceria Institucional (ASSEJUF-RN) — Casa Amelis",
-      "url": "https://notion.so/3ca82cfc4f0a804aa25bf6b81bec5583",
-      "bg": "#f5e0e9",
-      "fg": "#c04274",
-      "name": "amelis",
-      "done": true
-    },
-    {
-      "date": "2026-09-02",
-      "title": "[EXTRA] - KUR - Refil",
-      "url": "https://notion.so/3c682cfc4f0a8027bb18c5595840b434",
-      "bg": "#f5e0e9",
-      "fg": "#c04274",
-      "name": "amelis",
-      "done": true
-    },
-    {
-      "date": "2026-09-08",
-      "title": "[EXTRA] Loção kur",
-      "url": "https://notion.so/3c682cfc4f0a8090acc2f8081813c5de",
-      "bg": "#f5e0e9",
-      "fg": "#c04274",
-      "name": "amelis",
-      "done": true
-    },
-    {
-      "date": "2026-09-01",
-      "title": "[30/08] [36] Fechamento de agosto — o mês que abriu o spa",
-      "url": "https://notion.so/39c82cfc4f0a819b8718ea275b4f4cdf",
-      "bg": "#f5e0e9",
-      "fg": "#c04274",
-      "name": "amelis",
-      "done": true
-    },
-    {
-      "date": "2026-09-03",
-      "title": "[10/08] [10] Inegociáveis — o cuidado que vira escolha de vida",
-      "url": "https://notion.so/36c82cfc4f0a813797cad7e343b7eaf8",
-      "bg": "#f5e0e9",
-      "fg": "#c04274",
-      "name": "amelis",
-      "done": true
-    },
-    {
-      "date": "2026-09-02",
-      "title": "Reunião de ajustes",
-      "url": "https://notion.so/3cb82cfc4f0a8038823cca68dd35cc0f",
-      "bg": "#fdecc8",
-      "fg": "#8a4e00",
-      "name": "ch representações",
       "done": true
     }
   ]
