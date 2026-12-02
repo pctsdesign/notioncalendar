@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T06:37:20.058Z",
+  "updated": "2026-12-02T03:58:41.617Z",
   "events": [
     {
       "date": "2026-11-30",
@@ -1115,6 +1115,132 @@
       "bg": "#dbeddb",
       "fg": "#448361",
       "name": "jocil",
+      "done": false
+    },
+    {
+      "date": "2026-12-04",
+      "title": "[evento] roberto sanfoneiro",
+      "url": "https://notion.so/42982cfc4f0a810e825decf93c4e48c8",
+      "bg": "#fadec9",
+      "fg": "#c47615",
+      "name": "ppg",
+      "done": true
+    },
+    {
+      "date": "2026-12-12",
+      "title": "[evento] kauany grazielly",
+      "url": "https://notion.so/42982cfc4f0a8129a152cc655295b919",
+      "bg": "#fadec9",
+      "fg": "#c47615",
+      "name": "ppg",
+      "done": true
+    },
+    {
+      "date": "2026-12-25",
+      "title": "[evento] roberto sanfoneiro",
+      "url": "https://notion.so/42982cfc4f0a813e8a33e2fca7cb4fb1",
+      "bg": "#fadec9",
+      "fg": "#c47615",
+      "name": "ppg",
+      "done": true
+    },
+    {
+      "date": "2026-12-30",
+      "title": "[evento] kauany grazielly",
+      "url": "https://notion.so/42982cfc4f0a8145910bcfdcf80e8dd2",
+      "bg": "#fadec9",
+      "fg": "#c47615",
+      "name": "ppg",
+      "done": true
+    },
+    {
+      "date": "2026-12-23",
+      "title": "[evento] kauany grazielly",
+      "url": "https://notion.so/42982cfc4f0a81549fa7f28bab233ede",
+      "bg": "#fadec9",
+      "fg": "#c47615",
+      "name": "ppg",
+      "done": true
+    },
+    {
+      "date": "2026-12-05",
+      "title": "[evento] kauany grazielly",
+      "url": "https://notion.so/42982cfc4f0a815d9b6acc81553beda4",
+      "bg": "#fadec9",
+      "fg": "#c47615",
+      "name": "ppg",
+      "done": true
+    },
+    {
+      "date": "2026-12-31",
+      "title": "[evento] banda sistema — réveillon",
+      "url": "https://notion.so/42982cfc4f0a8172bee7cb4438742f45",
+      "bg": "#fadec9",
+      "fg": "#c47615",
+      "name": "ppg",
+      "done": true
+    },
+    {
+      "date": "2026-12-11",
+      "title": "[evento] mercinho sanfoneiro",
+      "url": "https://notion.so/42982cfc4f0a818097a8e63af89908e6",
+      "bg": "#fadec9",
+      "fg": "#c47615",
+      "name": "ppg",
+      "done": true
+    },
+    {
+      "date": "2027-01-02",
+      "title": "[evento] kauany grazielly",
+      "url": "https://notion.so/42982cfc4f0a819296dcdcd9bdda48a0",
+      "bg": "#fadec9",
+      "fg": "#c47615",
+      "name": "ppg",
+      "done": true
+    },
+    {
+      "date": "2026-12-26",
+      "title": "[evento] kauany grazielly",
+      "url": "https://notion.so/42982cfc4f0a81cd854cf6ec7527ebbf",
+      "bg": "#fadec9",
+      "fg": "#c47615",
+      "name": "ppg",
+      "done": true
+    },
+    {
+      "date": "2026-12-19",
+      "title": "[evento] kauany grazielly",
+      "url": "https://notion.so/42982cfc4f0a81e6a17af2363b4aa917",
+      "bg": "#fadec9",
+      "fg": "#c47615",
+      "name": "ppg",
+      "done": true
+    },
+    {
+      "date": "2026-12-24",
+      "title": "[evento] grazi vila nueva",
+      "url": "https://notion.so/42982cfc4f0a81f3967df59a51faba16",
+      "bg": "#fadec9",
+      "fg": "#c47615",
+      "name": "ppg",
+      "done": true
+    },
+    {
+      "date": "2026-12-18",
+      "title": "[evento] zé pegado",
+      "url": "https://notion.so/42982cfc4f0a81f58fd5eae221aae2b5",
+      "bg": "#fadec9",
+      "fg": "#c47615",
+      "name": "ppg",
+      "done": true
+    },
+    {
+      "date": "2026-12-01",
+      "title": "PDF - Picnic",
+      "url": "https://notion.so/42982cfc4f0a80ab946de7742850ad8e",
+      "bg": "#fadec9",
+      "fg": "#c47615",
+      "name": "ppg",
       "done": false
     },
     {
