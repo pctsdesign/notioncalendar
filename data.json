@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T03:58:41.617Z",
+  "updated": "2026-12-03T03:38:28.381Z",
   "events": [
     {
       "date": "2026-11-30",
@@ -1118,6 +1118,15 @@
       "done": false
     },
     {
+      "date": "2026-12-02",
+      "title": "[PPG] F02.12 - ",
+      "url": "https://notion.so/42a82cfc4f0a802c9589e08d2c1a3b47",
+      "bg": "#fadec9",
+      "fg": "#c47615",
+      "name": "ppg",
+      "done": false
+    },
+    {
       "date": "2026-12-04",
       "title": "[evento] roberto sanfoneiro",
       "url": "https://notion.so/42982cfc4f0a810e825decf93c4e48c8",
@@ -1241,7 +1250,7 @@
       "bg": "#fadec9",
       "fg": "#c47615",
       "name": "ppg",
-      "done": false
+      "done": true
     },
     {
       "date": "2026-11-12",
