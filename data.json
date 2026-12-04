@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T04:58:17.955Z",
+  "updated": "2026-12-04T13:59:14.022Z",
   "events": [
     {
       "date": "2026-11-30",
@@ -1115,6 +1115,15 @@
       "bg": "#dbeddb",
       "fg": "#448361",
       "name": "jocil",
+      "done": false
+    },
+    {
+      "date": "2026-12-07",
+      "title": "(sem título)",
+      "url": "https://notion.so/42c82cfc4f0a806dafb4fc57f62e9101",
+      "bg": "#fadec9",
+      "fg": "#c47615",
+      "name": "ppg",
       "done": false
     },
     {
