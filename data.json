@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T21:48:07.235Z",
+  "updated": "2027-01-01T02:27:51.713Z",
   "events": [
     {
       "date": "2026-11-30",
@@ -281,249 +281,6 @@
       "done": false
     },
     {
-      "date": "2026-10-29",
-      "title": "(sem título)",
-      "url": "https://notion.so/3f882cfc4f0a8040a3b4cdad52f44c8a",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
-      "date": "2026-10-19",
-      "title": "(sem título)",
-      "url": "https://notion.so/3f882cfc4f0a8022a0e2cd9e4fa56bf0",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
-      "date": "2026-10-16",
-      "title": "(sem título)",
-      "url": "https://notion.so/3ec82cfc4f0a80f19ebefcf50171669a",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
-      "date": "2026-10-20",
-      "title": "(sem título)",
-      "url": "https://notion.so/3ec82cfc4f0a808cb3ebc67b3b2258ce",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
-      "date": "2026-10-22",
-      "title": "(sem título)",
-      "url": "https://notion.so/3ec82cfc4f0a807faea6e52ccdf570b2",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
-      "date": "2026-10-21",
-      "title": "(sem título)",
-      "url": "https://notion.so/3ec82cfc4f0a80baa11adb818cce70b1",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
-      "date": "2026-10-20",
-      "title": "(sem título)",
-      "url": "https://notion.so/3ec82cfc4f0a800d9b37f5fae506ea11",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
-      "date": "2026-10-19",
-      "title": "(sem título)",
-      "url": "https://notion.so/3ec82cfc4f0a80249899f85a2cf0f05d",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
-      "date": "2026-10-23",
-      "title": "(sem título)",
-      "url": "https://notion.so/3ec82cfc4f0a801ea175d3567dadf988",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
-      "date": "2026-10-17",
-      "title": "(sem título)",
-      "url": "https://notion.so/3ec82cfc4f0a80fdb413e6f436b18a04",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
-      "date": "2026-10-19",
-      "title": "(sem título)",
-      "url": "https://notion.so/3ec82cfc4f0a801ea461f71242a174df",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
-      "date": "2026-10-30",
-      "title": "(sem título)",
-      "url": "https://notion.so/3ec82cfc4f0a80d7b201d700613000f8",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
-      "date": "2026-10-28",
-      "title": "(sem título)",
-      "url": "https://notion.so/3ec82cfc4f0a80d69f63fcdcd8dcd44d",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
-      "date": "2026-10-26",
-      "title": "(sem título)",
-      "url": "https://notion.so/3ec82cfc4f0a808f8861d7fdf8dfb8c7",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
-      "date": "2026-10-24",
-      "title": "(sem título)",
-      "url": "https://notion.so/3ec82cfc4f0a80e5998fe8af17df42dc",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
-      "date": "2026-10-22",
-      "title": "(sem título)",
-      "url": "https://notion.so/3ec82cfc4f0a8031a078dff060f1cd09",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
-      "date": "2026-10-20",
-      "title": "(sem título)",
-      "url": "https://notion.so/3ec82cfc4f0a80659e4bd496df33fdc9",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
-      "date": "2026-10-17",
-      "title": "(sem título)",
-      "url": "https://notion.so/3ec82cfc4f0a802a90b5d06d46376ddd",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
-      "date": "2026-10-15",
-      "title": "(sem título)",
-      "url": "https://notion.so/3ec82cfc4f0a8054b7b0e7cc3ed1f946",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
-      "date": "2026-10-13",
-      "title": "(sem título)",
-      "url": "https://notion.so/3ec82cfc4f0a8084b23af21ecf12a692",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
-      "date": "2026-10-09",
-      "title": "(sem título)",
-      "url": "https://notion.so/3ec82cfc4f0a800db0f9cd8fc79b8dad",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
-      "date": "2026-10-07",
-      "title": "(sem título)",
-      "url": "https://notion.so/3ec82cfc4f0a8024ae13c2c1ad8d0122",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
-      "date": "2026-10-05",
-      "title": "(sem título)",
-      "url": "https://notion.so/3ec82cfc4f0a8048a8edd636ffe6a86c",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
-      "date": "2026-10-22",
-      "title": "(sem título)",
-      "url": "https://notion.so/3ec82cfc4f0a805593c7cd40ef5b4d7a",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": true
-    },
-    {
-      "date": "2026-10-21",
-      "title": "(sem título)",
-      "url": "https://notion.so/3ec82cfc4f0a80768898e3b747347143",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": true
-    },
-    {
-      "date": "2026-10-06",
-      "title": "(sem título)",
-      "url": "https://notion.so/3ec82cfc4f0a80b0aab0cd83cf4e7464",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": true
-    },
-    {
-      "date": "2026-10-12",
-      "title": "(sem título)",
-      "url": "https://notion.so/3ec82cfc4f0a80aba77de50a80ea5881",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
       "date": "2026-11-09",
       "title": "(sem título)",
       "url": "https://notion.so/3ec82cfc4f0a809192bee56cf55a92ad",
@@ -551,108 +308,9 @@
       "done": true
     },
     {
-      "date": "2026-10-01",
-      "title": "(sem título)",
-      "url": "https://notion.so/3ec82cfc4f0a80bbaacfdc2a397513fb",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
-      "date": "2026-10-10",
-      "title": "(sem título)",
-      "url": "https://notion.so/3dc82cfc4f0a80b3a598cbc3f14f7e20",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
-      "date": "2026-10-09",
-      "title": "(sem título)",
-      "url": "https://notion.so/3dc82cfc4f0a803081c3e88573ad0114",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
-      "date": "2026-10-08",
-      "title": "(sem título)",
-      "url": "https://notion.so/3dc82cfc4f0a805a82ebfae3f5e3cab0",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
-      "date": "2026-10-15",
-      "title": "(sem título)",
-      "url": "https://notion.so/3dc82cfc4f0a80f182a6d3834da4d165",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
-      "date": "2026-10-06",
-      "title": "(sem título)",
-      "url": "https://notion.so/3dc82cfc4f0a8055b4dadf7dd72d1987",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
-      "date": "2026-10-05",
-      "title": "(sem título)",
-      "url": "https://notion.so/3dc82cfc4f0a80af8616d343a69b4287",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
       "date": "2026-11-03",
       "title": "(sem título)",
       "url": "https://notion.so/3dc82cfc4f0a806798d4d1cbf1e7ce95",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
-      "date": "2026-10-02",
-      "title": "(sem título)",
-      "url": "https://notion.so/3dc82cfc4f0a803cadcff2ed30f5edee",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
-      "date": "2026-10-07",
-      "title": "(sem título)",
-      "url": "https://notion.so/3dc82cfc4f0a8054a27fe8b5e86263a6",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
-      "date": "2026-10-01",
-      "title": "(sem título)",
-      "url": "https://notion.so/3dc82cfc4f0a802f9e07e471bf7ac6d5",
-      "bg": "#d3e5ef",
-      "fg": "#2e7dc7",
-      "name": "eko",
-      "done": false
-    },
-    {
-      "date": "2026-10-01",
-      "title": "(sem título)",
-      "url": "https://notion.so/3dc82cfc4f0a8042afaee7a3879fb661",
       "bg": "#d3e5ef",
       "fg": "#2e7dc7",
       "name": "eko",
@@ -1019,51 +677,6 @@
       "done": false
     },
     {
-      "date": "2026-10-08",
-      "title": "[JOC] - S30/07 - Uma casa bonita chama atenção.",
-      "url": "https://notion.so/3ca82cfc4f0a81e7b5fbe7d7ebbb3667",
-      "bg": "#dbeddb",
-      "fg": "#448361",
-      "name": "jocil",
-      "done": true
-    },
-    {
-      "date": "2026-10-14",
-      "title": "[JOC] - S29/08 - Uma cortina precisa funcionar em dois momentos.",
-      "url": "https://notion.so/3ca82cfc4f0a814fb816e17d0b1dc6c4",
-      "bg": "#dbeddb",
-      "fg": "#448361",
-      "name": "jocil",
-      "done": true
-    },
-    {
-      "date": "2026-10-02",
-      "title": "[JOC] - S02/10 - Nem toda transformação precisa mudar o ambiente inteiro.",
-      "url": "https://notion.so/3ca82cfc4f0a81549cd8ed07b1a1f122",
-      "bg": "#dbeddb",
-      "fg": "#448361",
-      "name": "jocil",
-      "done": true
-    },
-    {
-      "date": "2026-10-07",
-      "title": "[JOC] - S28/08 - Escolher um tecido isoladamente é fácil.",
-      "url": "https://notion.so/3ca82cfc4f0a8168bb69ec0bfa9994d6",
-      "bg": "#dbeddb",
-      "fg": "#448361",
-      "name": "jocil",
-      "done": true
-    },
-    {
-      "date": "2026-10-14",
-      "title": "[JOC] - S31/08 - Antes de escolher a cor do enxoval, pense:",
-      "url": "https://notion.so/3ca82cfc4f0a8173a20dc5afb09de86b",
-      "bg": "#dbeddb",
-      "fg": "#448361",
-      "name": "jocil",
-      "done": true
-    },
-    {
       "date": "2026-11-20",
       "title": "[JOC] - S31/10 - [INSTITUCIONAL] A casa se prepara para um novo tempo",
       "url": "https://notion.so/3ca82cfc4f0a8177a45feef6018e1afa",
@@ -1073,45 +686,9 @@
       "done": true
     },
     {
-      "date": "2026-10-06",
-      "title": "[JOC] - S25/08",
-      "url": "https://notion.so/3ca82cfc4f0a81918bd1d3b75f79501f",
-      "bg": "#dbeddb",
-      "fg": "#448361",
-      "name": "jocil",
-      "done": true
-    },
-    {
-      "date": "2026-10-06",
-      "title": "[JOC] - S22/09 - Tem uma janela bonita aí?",
-      "url": "https://notion.so/3ca82cfc4f0a81be80f1f6db40a80793",
-      "bg": "#dbeddb",
-      "fg": "#448361",
-      "name": "jocil",
-      "done": true
-    },
-    {
       "date": "2026-11-18",
       "title": "[JOC] - S01/10 - [CORTINAS] A elegância do movimento",
       "url": "https://notion.so/3ca82cfc4f0a81d186b7fbdb4a2275fb",
-      "bg": "#dbeddb",
-      "fg": "#448361",
-      "name": "jocil",
-      "done": true
-    },
-    {
-      "date": "2026-10-13",
-      "title": "[JOC] - S16/08 - A mesma cor nunca é a mesma",
-      "url": "https://notion.so/3ca82cfc4f0a81d9af2bf9d7923b8567",
-      "bg": "#dbeddb",
-      "fg": "#448361",
-      "name": "jocil",
-      "done": true
-    },
-    {
-      "date": "2026-10-05",
-      "title": "[JOC] - S21/08 - ",
-      "url": "https://notion.so/3ca82cfc4f0a8193a6efd095249610d5",
       "bg": "#dbeddb",
       "fg": "#448361",
       "name": "jocil",
@@ -1757,15 +1334,6 @@
       "done": true
     },
     {
-      "date": "2026-10-31",
-      "title": "[PPG] S31.10 — Promoção Junior — Pausa na Vila + Fondue",
-      "url": "https://notion.so/40882cfc4f0a8101a18bd61bfc7c5913",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
       "date": "2026-11-01",
       "title": "[evento] paula dayana",
       "url": "https://notion.so/40882cfc4f0a810d8ca5e917dbb556a7",
@@ -1775,306 +1343,9 @@
       "done": true
     },
     {
-      "date": "2026-10-31",
-      "title": "[PPG] Promoção Nov/Dez — Pausa na Vila com um Presente",
-      "url": "https://notion.so/40882cfc4f0a810f9801c638c8a53aa2",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
       "date": "2026-11-01",
       "title": "[PPG] S01.11 — Paula Dayana ao Vivo + Feriado de Finados",
       "url": "https://notion.so/40882cfc4f0a81cf9b70e6c01ae81a55",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-10-31",
-      "title": "[evento] mercinho sanfoneiro",
-      "url": "https://notion.so/40882cfc4f0a81ddab4dca543d01bb33",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-10-17",
-      "title": "[PPG] Contagem Regressiva — Oktober da Vila",
-      "url": "https://notion.so/3f782cfc4f0a813584ded95ad3cfc10c",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-10-06",
-      "title": "Programação do FDS",
-      "url": "https://notion.so/3f182cfc4f0a806fb65dcad9bec7d3d1",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-10-05",
-      "title": "[PPG] S05.10 - A VILA ESTÁ DE VOLTA",
-      "url": "https://notion.so/3ed82cfc4f0a80198d1bf3151e53191d",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-10-30",
-      "title": "[PPG] S30.10 - SEXTA TEM MÚSICA NA VILA - Roberto Sanfoneiro",
-      "url": "https://notion.so/3ed82cfc4f0a8019a2fbe2f05129e697",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-10-31",
-      "title": "[PPG] S31.10 - HOJE NA VILA — MERCINHO SANFONEIRO",
-      "url": "https://notion.so/3ec82cfc4f0a8063b1d4d4fa1824d15f",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-10-29",
-      "title": "[PPG] S29.10 - A MÚSICA DO FIM DE SEMANA",
-      "url": "https://notion.so/3ec82cfc4f0a8005a825feff1b05bec1",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-10-28",
-      "title": "[PPG] S28.10 - OLHE COM MAIS CALMA",
-      "url": "https://notion.so/3ec82cfc4f0a8027828cf27c87d3eab8",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-10-27",
-      "title": "[PPG] S27.10 - O FERIADO ESTÁ CHEGANDO",
-      "url": "https://notion.so/3ec82cfc4f0a809c8a1cc903687a82cf",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-10-18",
-      "title": "[PPG] S18.10 - DOMINGO AO AR LIVRE",
-      "url": "https://notion.so/3ec82cfc4f0a80b4a597cf1ad41d468d",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-10-26",
-      "title": "[PPG] S26.10 - A FESTA PASSOU. A VILA CONTINUA.",
-      "url": "https://notion.so/3ec82cfc4f0a807fbdcaf40cb393743f",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-10-24",
-      "title": "[PPG] S24.10 - É HOJE!",
-      "url": "https://notion.so/3ec82cfc4f0a807d89a8ed413ce77268",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-10-23",
-      "title": "[PPG] S23.10 - ESTÁ ABERTO O oktober da vila — dj solon silvestre",
-      "url": "https://notion.so/3ec82cfc4f0a80519252f90765b83288",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-10-22",
-      "title": "[PPG] S22.10 - NESTE SÁBADO",
-      "url": "https://notion.so/3ec82cfc4f0a80eb9373d87d3bde4c67",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-10-21",
-      "title": "[PPG] S21.10 - A VILA JÁ ESTÁ ENTRANDO NO CLIMA",
-      "url": "https://notion.so/3ec82cfc4f0a80799e48db850ac88c4a",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-10-20",
-      "title": "[PPG] S20.10 - VENHA PASSAR O DIA",
-      "url": "https://notion.so/3ec82cfc4f0a8095bcccd011a5025ba5",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-10-19",
-      "title": "[PPG] S19.10 - A SEMANA COMEÇA NA SERRA",
-      "url": "https://notion.so/3ec82cfc4f0a80ed9892ec097b0a707f",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-10-25",
-      "title": "[PPG] S25.10 - DEPOIS DA FESTA, CALMA",
-      "url": "https://notion.so/3ec82cfc4f0a80aa9410e453c36479b2",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-10-16",
-      "title": "[PPG] S16.10 - SEXTA TEM MÚSICA NA VILA ",
-      "url": "https://notion.so/3ec82cfc4f0a801bbc4fe094dc0e82eb",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-10-15",
-      "title": "[PPG] S15.10 - A MÚSICA DO FIM DE SEMANA",
-      "url": "https://notion.so/3ec82cfc4f0a805f825ee0c3465630b5",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-10-14",
-      "title": "[PPG] S14.10 - PRIMEIRO, O CAFÉ",
-      "url": "https://notion.so/3ec82cfc4f0a8016aa89c584314a4420",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-10-13",
-      "title": "[PPG] S13.10 - DEIXE O MUNDO LÁ FORA",
-      "url": "https://notion.so/3ec82cfc4f0a804989e6e34403120a18",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-10-12",
-      "title": "[PPG] S12.10 - HOJE, O DIA É DELAS",
-      "url": "https://notion.so/3ec82cfc4f0a8066b994e0754ad3b50a",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-10-11",
-      "title": "[PPG] S11.10 - Termine com Citrika",
-      "url": "https://notion.so/3ec82cfc4f0a80f5ad79cff5a04311a6",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-10-10",
-      "title": "[PPG] S10.10 - HOJE NA VILA - VITOR SANFONEIRO",
-      "url": "https://notion.so/3ec82cfc4f0a806697fbd1879e150b56",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-10-09",
-      "title": "[PPG] S09.10 - É HOJE - ROBERTO SANFONEIRO",
-      "url": "https://notion.so/3ec82cfc4f0a80f8917bcd374fb01035",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-10-08",
-      "title": "[PPG] S08.10 -  MÚSICA DO FIM DE SEMANA",
-      "url": "https://notion.so/3ec82cfc4f0a80f88680e5bf9e486448",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-10-07",
-      "title": "[PPG] S07.10 - UM PASSEIO SEM ROTEIRO",
-      "url": "https://notion.so/3ec82cfc4f0a80e3bd9ff006b43a8c4c",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-10-06",
-      "title": "[PPG] S06.10 - VENHA PASSAR O DIA",
-      "url": "https://notion.so/3ec82cfc4f0a80acaba2cd11e5d7f5a3",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-10-07",
-      "title": "[PPG] F07.10 - ASMR da Vila",
-      "url": "https://notion.so/3ec82cfc4f0a8040a6b6f84f5139ea70",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-10-03",
-      "title": "[PPG] S03.10 - ",
-      "url": "https://notion.so/3ec82cfc4f0a80deba1ecb0964b178fe",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-10-02",
-      "title": "[PPG] S02.10 - OUTUBRO COMEÇA NA SERRA",
-      "url": "https://notion.so/3ec82cfc4f0a80a2b9fff3a137b5a1cc",
       "bg": "#fadec9",
       "fg": "#c47615",
       "name": "ppg",
@@ -2099,15 +1370,6 @@
       "done": true
     },
     {
-      "date": "2026-10-05",
-      "title": "[picnic e spa]",
-      "url": "https://notion.so/3e582cfc4f0a8014947ee6e51d2aa20d",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
       "date": "2026-11-03",
       "title": "[começar a falar de natal/confraternizações]",
       "url": "https://notion.so/3e582cfc4f0a8018bbf2e583005ea465",
@@ -2117,45 +1379,9 @@
       "done": true
     },
     {
-      "date": "2026-10-06",
-      "title": "[gravação com Lorena e Junior]",
-      "url": "https://notion.so/3e582cfc4f0a8029a2d0e713248b58ba",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-10-03",
-      "title": "[eleições]",
-      "url": "https://notion.so/3e582cfc4f0a807b8859c202152187d0",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-10-27",
-      "title": "[reforçar feriado]",
-      "url": "https://notion.so/3e582cfc4f0a8019b0e5ce4c97b8b174",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
       "date": "2026-11-01",
       "title": "[feriado de finados]",
       "url": "https://notion.so/3e582cfc4f0a80a68a0de0cb6bdab4be",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-10-07",
-      "title": "[reforçar hospedagem 13 a 15]",
-      "url": "https://notion.so/3e582cfc4f0a805dae69ee0f0efb6ad6",
       "bg": "#fadec9",
       "fg": "#c47615",
       "name": "ppg",
@@ -2174,123 +1400,6 @@
       "date": "2026-11-21",
       "title": "[nome para brega]",
       "url": "https://notion.so/3e582cfc4f0a809ab972d7748f0aec2d",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-10-12",
-      "title": "[DIA DAS CRIANÇA - nossa sra aparecida]",
-      "url": "https://notion.so/3e582cfc4f0a80749fbcc2c18a0c6d43",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-10-02",
-      "title": "AVISO DE FECHAMENTO",
-      "url": "https://notion.so/3e582cfc4f0a804ea9e2f5aad642bb7a",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-10-03",
-      "title": "[fechada para o público]",
-      "url": "https://notion.so/3e582cfc4f0a80bf9afdd7b225d0e971",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-10-02",
-      "title": "[evento] roberto sanfoneiro",
-      "url": "https://notion.so/3dd82cfc4f0a8127b045f3a4b3380ca1",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-10-24",
-      "title": "[evento] oktober da vila — dj solon / robinz band / rebecca martins",
-      "url": "https://notion.so/3dd82cfc4f0a81308638c20ddf83ac4b",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-10-11",
-      "title": "[evento] sandrinho rits — forró",
-      "url": "https://notion.so/3dd82cfc4f0a8143b2f5c10a00f87f56",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-10-03",
-      "title": "[evento] casamento benjamim — robinz band",
-      "url": "https://notion.so/3dd82cfc4f0a816a8541c7c43328bf8c",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-10-10",
-      "title": "[evento] vitor sanfoneiro",
-      "url": "https://notion.so/3dd82cfc4f0a819aa810e899fee1fb7d",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-10-23",
-      "title": "[evento] abertura oktober da vila — dj solon silvestre",
-      "url": "https://notion.so/3dd82cfc4f0a81a2aca6eb1ffbed840d",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-10-09",
-      "title": "[evento] roberto sanfoneiro",
-      "url": "https://notion.so/3dd82cfc4f0a81aa80dbdd78db8b3d5b",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-10-17",
-      "title": "[evento] kauany - aniv de lorena",
-      "url": "https://notion.so/3dd82cfc4f0a81b8b229e7cfadc7eb23",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-10-30",
-      "title": "[evento] roberto sanfoneiro",
-      "url": "https://notion.so/3dd82cfc4f0a81bc8022d4736e6b4ab9",
-      "bg": "#fadec9",
-      "fg": "#c47615",
-      "name": "ppg",
-      "done": true
-    },
-    {
-      "date": "2026-10-08",
-      "title": "[PPG] - Feed - Carrossel - \"Preciso de um fim de semana aqui”",
-      "url": "https://notion.so/3d682cfc4f0a80efacb3eae305166828",
       "bg": "#fadec9",
       "fg": "#c47615",
       "name": "ppg",
@@ -2324,27 +1433,9 @@
       "done": true
     },
     {
-      "date": "2026-10-26",
-      "title": "[PREÇO DE CUSTO]",
-      "url": "https://notion.so/40182cfc4f0a800b8334c726400f7be4",
-      "bg": "#e8deee",
-      "fg": "#9065b0",
-      "name": "movelaria",
-      "done": true
-    },
-    {
       "date": "2026-11-09",
       "title": "[BLACK FRIDAY]",
       "url": "https://notion.so/40182cfc4f0a80819c4fcc1936a3d995",
-      "bg": "#e8deee",
-      "fg": "#9065b0",
-      "name": "movelaria",
-      "done": true
-    },
-    {
-      "date": "2026-10-28",
-      "title": "JORNAL | AGORA RN - CATÁLOGO — ESQUENTA BLACK FRIDAY",
-      "url": "https://notion.so/40182cfc4f0a800aa7f1daa77df76158",
       "bg": "#e8deee",
       "fg": "#9065b0",
       "name": "movelaria",
@@ -2363,6 +1454,15 @@
       "date": "2026-12-01",
       "title": "[TOP 20 CLUBE MOVELARIA]",
       "url": "https://notion.so/3c982cfc4f0a8097bbc9f11993d234c4",
+      "bg": "#e8deee",
+      "fg": "#9065b0",
+      "name": "movelaria",
+      "done": true
+    },
+    {
+      "date": "2027-04-01",
+      "title": "[MILÃO 2027]",
+      "url": "https://notion.so/3c982cfc4f0a806b831fe198942c261f",
       "bg": "#e8deee",
       "fg": "#9065b0",
       "name": "movelaria",
@@ -2390,15 +1490,6 @@
       "date": "2026-12-14",
       "title": "[GANHADOR ORA]",
       "url": "https://notion.so/3c982cfc4f0a802f8701f9e91503c96a",
-      "bg": "#e8deee",
-      "fg": "#9065b0",
-      "name": "movelaria",
-      "done": true
-    },
-    {
-      "date": "2026-10-25",
-      "title": "[ANIVERSÁRIO DE KLEISA]",
-      "url": "https://notion.so/3c982cfc4f0a801e8e39e8ca3aa0faeb",
       "bg": "#e8deee",
       "fg": "#9065b0",
       "name": "movelaria",
